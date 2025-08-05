@@ -1,0 +1,823 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Credit card transactions - Indi (Credit card transactions - India - Simple)' inline='true' name='federated.0rgm3l5183sdaj1ekza160wwb5qs' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Credit card transactions - India - Simple' name='excel-direct.181u0ns1l6cmtp1gvdono1ypaqwo'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='B:/data science/Credit card transactions - India - Simple.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.181u0ns1l6cmtp1gvdono1ypaqwo' name='Credit card transactions - Indi' table='[&apos;Credit card transactions - Indi$&apos;]' type='table'>
+          <columns gridOrigin='A1:G10001:no:A1:G10001:0' header='yes' outcome='6'>
+            <column datatype='integer' name='index' ordinal='0' />
+            <column datatype='string' name='City' ordinal='1' />
+            <column datatype='date' name='Date' ordinal='2' />
+            <column datatype='string' name='Card Type' ordinal='3' />
+            <column datatype='string' name='Exp Type' ordinal='4' />
+            <column datatype='string' name='Gender' ordinal='5' />
+            <column datatype='integer' name='Amount' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Credit card transactions - Indi]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:G10001:no:A1:G10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>index</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[index]</local-name>
+            <parent-name>[Credit card transactions - Indi]</parent-name>
+            <remote-alias>index</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Credit card transactions - Indi]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[Credit card transactions - Indi]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Card Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Card Type]</local-name>
+            <parent-name>[Credit card transactions - Indi]</parent-name>
+            <remote-alias>Card Type</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Exp Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Exp Type]</local-name>
+            <parent-name>[Credit card transactions - Indi]</parent-name>
+            <remote-alias>Exp Type</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Credit card transactions - Indi]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Amount]</local-name>
+            <parent-name>[Credit card transactions - Indi]</parent-name>
+            <remote-alias>Amount</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+      <column caption='Credit card transactions - Indi' datatype='table' name='[__tableau_internal_object_id__].[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]' role='measure' type='quantitative' />
+      <column caption='Index' datatype='integer' name='[index]' role='measure' type='quantitative' />
+      <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/MOHAMM~1/AppData/Local/Temp/TableauTemp/#TableauTemp_0khcpx21h9kkvv1c1qh9c0crhk23.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/05/2025 05:54:57 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>index</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[index]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>index</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Credit card transactions - Indi</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>26052</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Credit card transactions - Indi</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1237</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Credit card transactions - Indi</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1317</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Card Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Card Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Card Type</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Credit card transactions - Indi</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Exp Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Exp Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Exp Type</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Credit card transactions - Indi</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Credit card transactions - Indi</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Amount</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Credit card transactions - Indi</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24834</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Gender:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;F&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;M&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Credit card transactions - Indi' id='Credit card transactions - Indi_D76D58A5225847B2A015815E660CCD3A'>
+            <properties context=''>
+              <relation connection='excel-direct.181u0ns1l6cmtp1gvdono1ypaqwo' name='Credit card transactions - Indi' table='[&apos;Credit card transactions - Indi$&apos;]' type='table'>
+                <columns gridOrigin='A1:G10001:no:A1:G10001:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='index' ordinal='0' />
+                  <column datatype='string' name='City' ordinal='1' />
+                  <column datatype='date' name='Date' ordinal='2' />
+                  <column datatype='string' name='Card Type' ordinal='3' />
+                  <column datatype='string' name='Exp Type' ordinal='4' />
+                  <column datatype='string' name='Gender' ordinal='5' />
+                  <column datatype='integer' name='Amount' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='credit card transaction in visual'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Credit card transactions - Indi (Credit card transactions - India - Simple)' name='federated.0rgm3l5183sdaj1ekza160wwb5qs' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0rgm3l5183sdaj1ekza160wwb5qs'>
+            <column datatype='string' name='[Card Type]' role='dimension' type='nominal' />
+            <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column caption='Index' datatype='integer' name='[index]' role='measure' type='quantitative' />
+            <column-instance column='[Card Type]' derivation='None' name='[none:Card Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[City]' derivation='None' name='[none:City:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[index]' derivation='Sum' name='[sum:index:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:City:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:City:nk]' member='&quot;Bengaluru, India&quot;' />
+              <groupfilter function='member' level='[none:City:nk]' member='&quot;Chennai, India&quot;' />
+              <groupfilter function='member' level='[none:City:nk]' member='&quot;Hyderabad, India&quot;' />
+              <groupfilter function='member' level='[none:City:nk]' member='&quot;New Delhi, India&quot;' />
+              <groupfilter function='member' level='[none:City:nk]' member='&quot;Pune, India&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:City:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Card Type:nk]' value='103' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Gender:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#4e79a7' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[sum:index:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Gender:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#4e79a7' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[sum:index:qk]' y-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Gender:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#4e79a7' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0rgm3l5183sdaj1ekza160wwb5qs].[sum:index:qk] + [federated.0rgm3l5183sdaj1ekza160wwb5qs].[sum:index:qk])</rows>
+        <cols>([federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Card Type:nk] / [federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Card Type:nk])</cols>
+      </table>
+      <simple-id uuid='{448B6933-E39F-4F2C-BF35-350EEBB2D1BA}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones>
+        <zone h='100000' id='9' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98004' id='4' type-v2='layout-basic' w='97538' x='1231' y='998'>
+            <zone h='96008' id='7' param='horz' type-v2='layout-flow' w='95076' x='2462' y='1996'>
+              <zone h='96008' id='5' type-v2='layout-basic' w='79538' x='2462' y='1996'>
+                <zone h='96008' id='3' name='credit card transaction in visual' w='79538' x='2462' y='1996'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone fixed-size='101' h='96008' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='15538' x='82000' y='1996'>
+                <zone h='8978' id='8' name='credit card transaction in visual' pane-specification-id='2' param='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Gender:nk]' type-v2='color' w='15538' x='82000' y='1996'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='8' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='11' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98004' id='10' param='vert' type-v2='layout-flow' w='97538' x='1231' y='998'>
+                <zone fixed-size='280' h='96008' id='3' is-fixed='true' name='credit card transaction in visual' w='79538' x='2462' y='1996'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8978' id='8' name='credit card transaction in visual' pane-specification-id='2' param='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Gender:nk]' type-v2='color' w='15538' x='82000' y='1996'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{056B44A8-BCBC-4A81-B9BF-51F028A5AE15}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' maximized='true' name='credit card transaction in visual'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Card Type:nk]</field>
+            <field>[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:City:nk]</field>
+            <field>[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Gender:nk]</field>
+            <field>[federated.0rgm3l5183sdaj1ekza160wwb5qs].[yr:Date:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{3CFCAA11-9522-4F1E-BDB6-3C4509EC4034}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='credit card transaction in visual'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.0rgm3l5183sdaj1ekza160wwb5qs].[none:Gender:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='4' />
+      <simple-id uuid='{B7ED1FD3-AE55-40DE-87C1-BDB837F17AEF}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      mwAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='credit card transaction in visual' width='192'>
+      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
+      AABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
